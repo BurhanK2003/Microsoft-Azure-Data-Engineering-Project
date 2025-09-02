@@ -1,0 +1,9 @@
+{
+	"name": "proj-olym-adf",
+	"location": "canadacentral",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "19659b1f-b180-4ae5-9d2e-919ef50122bc",
+		"tenantId": "f78f4e5e-1e5d-42a1-ad6d-b65c15783f46"
+	}
+}
